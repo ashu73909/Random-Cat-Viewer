@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgb(243, 239, 239);
+    color: #111827;
+    position: relative;
+}
+/* This is a common modern pattern:
+
+Maximum width: 900px
+On mobile: 90% of viewport width */
+#m-cont{
+    width: min(900px, 90vw);
+    margin: 5px auto;
+    max-width: 1400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+}
+#cta-cont{
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    align-items: center;
+    gap: 10px;
+}
+#vBtn{
+    padding:10px 20px;
+    margin-top: 10px;
+    border-radius: 6px;
+
+}
+.enhance-card{
+    width: 100%;
+    max-width: 800px;
+
+    padding: 24px;
+
+    background: white;
+    border-radius: 16px;
+
+    box-shadow:
+        0 4px 10px rgba(0,0,0,0.08),
+        0 10px 25px rgba(0,0,0,0.06);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+#display-cont{
+    display: flex;
+    flex-direction:column;
+    gap:15px;
+}
+.image-enhance {
+    margin-top: 5px;
+    border-radius: 12px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-enhance:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
